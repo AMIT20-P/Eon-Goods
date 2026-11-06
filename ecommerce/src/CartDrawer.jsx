@@ -2,6 +2,7 @@ import React from 'react';
 import { useSelector, useDispatch } from 'react-redux';
 import { toggleCart, removeItem, clearCart } from './cartSlice.jsx';
 import toast from 'react-hot-toast';
+import { API_URL } from './api';
 
 // ── Razorpay script dynamically load karne ka helper ──
 // Razorpay ka checkout.js CDN se load karna padta hai — npm package nahi hota
@@ -45,7 +46,7 @@ const CartDrawer = () => {
     }
 
     // 2. Backend se Order ID maango
-    const orderRes = await fetch("http://localhost:5500/api/payment/create-order", {
+    const orderRes = await fetch(`${API_URL}/api/payment/create-order`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ amount: Math.round(total) }), // amount in rupees
@@ -72,7 +73,7 @@ const CartDrawer = () => {
       // Razorpay 3 values deta hai: order_id, payment_id, signature
       // ────────────────────────────────────────────
       handler: async (response) => {
-        const verifyRes = await fetch("http://localhost:5500/api/payment/verify", {
+        const verifyRes = await fetch(`${API_URL}/api/payment/verify`, {
           method: "POST",
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify({

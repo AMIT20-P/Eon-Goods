@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { Search, X, Loader } from 'lucide-react'
+import { API_URL } from '../api';
 
 const SearchModal = ({ onClose }) => {
     const [query, setQuery] = useState('');
@@ -32,7 +33,7 @@ const SearchModal = ({ onClose }) => {
         const timer = setTimeout(async () => {
             try {
                 setLoading(true);
-                const res = await fetch(`http://localhost:5500/api/products/search?q=${encodeURIComponent(query)}`);
+                const res = await fetch(`${API_URL}/api/products/search?q=${encodeURIComponent(query)}`);
                 const data = await res.json();
                 setResults(data);
                 setSearched(true);

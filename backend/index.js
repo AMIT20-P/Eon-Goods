@@ -9,11 +9,27 @@ import paymentRoutes from "./routes/payment.routes.js";
 
 dotenv.config();
 const app = express();
-const port = 5500;
+const port = process.env.PORT || 5500;
+
+const allowedOrigins = [
+  "http://localhost:5173",
+  "http://localhost:5174",
+  "http://localhost:3000",
+  process.env.FRONTEND_URL,
+].filter(Boolean);
 
 // CORS must come FIRST before all other middleware
 app.use(cors({
-  origin: ["http://localhost:5173","http://localhost:5174", "http://localhost:3000"],
+  origin: (origin, callback) => {
+    const isVercelOrigin = origin && /^https:\/\/[a-z0-9-]+\.vercel\.app$/.test(origin);
+
+    if (!origin || allowedOrigins.includes(origin) || isVercelOrigin) {
+      callback(null, true);
+      return;
+    }
+
+    callback(new Error("Origin is not allowed by CORS"));
+  },
   credentials: true,
   methods: ["GET", "POST", "PUT", "DELETE", "OPTIONS"],
   allowedHeaders: ["Content-Type", "Authorization"],

@@ -1,5 +1,6 @@
 import React, { useState } from 'react'
 import toast from 'react-hot-toast';
+import { API_URL } from '../api';
 
 const Auth = ({ onClose }) => {
   const [isLogin, setIsLogin] = useState(false);
@@ -43,8 +44,8 @@ const Auth = ({ onClose }) => {
     }
 
     const url = isLogin
-      ? "http://localhost:5500/api/auth/login"
-      : "http://localhost:5500/api/auth/signup";
+      ? `${API_URL}/api/auth/login`
+      : `${API_URL}/api/auth/signup`;
 
     // Only send relevant fields
     const payload = isLogin
@@ -72,7 +73,7 @@ const Auth = ({ onClose }) => {
       }
     } catch (error) {
       console.error("Network Error:", error);
-      alert("Cannot connect to server. Make sure the backend is running on port 5500.");
+      alert("Cannot connect to server. Please try again.");
     }
   }
 

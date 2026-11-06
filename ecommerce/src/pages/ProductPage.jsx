@@ -4,6 +4,7 @@ import { allproducts, Mastercolour } from '../components/Data'
 import { useDispatch } from 'react-redux'
 import { addItem } from '../cartSlice'
 import toast from 'react-hot-toast'
+import { API_URL } from '../api'
 
 
 const ProductPage = () => {
@@ -19,7 +20,7 @@ const ProductPage = () => {
                 setLoading(true);
 
                 // Fetch directly from DB by slug id
-                const response = await fetch(`http://localhost:5500/api/products/slug/${id}`);
+                const response = await fetch(`${API_URL}/api/products/slug/${id}`);
 
                 if (response.ok) {
                     const dbData = await response.json();
