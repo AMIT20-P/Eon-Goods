@@ -41,10 +41,10 @@ const Case = () => {
 
       <div className='w-full px-10 py-10 '>
         <div className='grid grid-cols-1 md:grid-cols-4 gap-6 pl-10 pr-10'>
-          <Card id="iphoneAirleather" picture={iphoneAirleather}   heading="iPhone Air Case" subheading="Ultra-Thin | Horween Leather" />
-          <Card id="iphoneAirsilver" picture={iphoneAirsilver}   heading="iPhone Air Case" subheading="Ultra-Thin | Horween Leather" />
-          <Card id="iphoneAirorange" picture={iphoneAirorange}   heading="iPhone Air Case" subheading="Ultra-Thin | Horween Leather" />
-          <Card id="iphoneAirscrambled" picture={iphoneAirscrambled} heading="iPhone Air Case" subheading="Ultra-Thin | Horween Leather" />
+          <Card id="iphoneAirleather" picture={iphoneAirleather}   heading="iPhone Air Case " subheading="Ultra-Thin | Horween Leather | Leather" />
+          <Card id="iphoneAirsilver" picture={iphoneAirsilver}   heading="iPhone Air Case " subheading="Ultra-Thin | Horween Leather | Silver" />
+          <Card id="iphoneAirorange" picture={iphoneAirorange}   heading="iPhone Air Case " subheading="Ultra-Thin | Horween Leather | Orange" />
+          <Card id="iphoneAirscrambled" picture={iphoneAirscrambled} heading="iPhone Air Case " subheading="Ultra-Thin | Horween Leather | Scrambled" />
         </div>
       </div>
 
@@ -67,10 +67,10 @@ const Case = () => {
 
       <div className='w-full px-10 py-10 '>
         <div className='grid grid-cols-1 md:grid-cols-4 gap-6 pl-10 pr-10'>
-          <Card id="ipad-leather-folio1" picture={ipadM3duckyblue} heading="iPad Leather Folio" subheading="M3 iPad | Horween Leather" />
-          <Card id="ipad-leather-folio2" picture={ipadM3green}     heading="iPad Leather Folio" subheading="M3 iPad | Horween Leather" />
-          <Card id="ipad-leather-folio3" picture={ipadM3red}       heading="iPad Leather Folio" subheading="M3 iPad | Horween Leather" />
-          <Card id="ipad-leather-folio4" picture={ipadM3trident}   heading="iPad Leather Folio" subheading="M3 iPad | Horween Leather" />
+          <Card id="ipad-leather-folio1" picture={ipadM3duckyblue} heading="iPad Leather Folio" subheading="M3 iPad | Horween Leather | Duckyblue" />
+          <Card id="ipad-leather-folio2" picture={ipadM3green}     heading="iPad Leather Folio" subheading="M3 iPad | Horween Leather | Green" />
+          <Card id="ipad-leather-folio3" picture={ipadM3red}       heading="iPad Leather Folio" subheading="M3 iPad | Horween Leather | Red" />
+          <Card id="ipad-leather-folio4" picture={ipadM3trident}   heading="iPad Leather Folio" subheading="M3 iPad | Horween Leather | Rident" />
         </div>
       </div>
 
@@ -78,10 +78,10 @@ const Case = () => {
 
       <div className='w-full px-10 py-10 '>
         <div className='grid grid-cols-1 md:grid-cols-4 gap-6 pl-10 pr-10'>
-          <Card id="airpods-leather-case" picture={airpodBlack}     heading="AirPods Leather Case" subheading="AirPods Pro | Horween Leather" />
-          <Card id="airpods-darling" picture={airpodDarling}   heading="AirPods Leather Case" subheading="AirPods Pro | Horween Leather" />
-          <Card id="airpods-Igiris" picture={airpodIgirisred} heading="AirPods Leather Case" subheading="AirPods Pro | Horween Leather" />
-          <Card id="airpods-Ironzap" picture={airpodIronzap}   heading="AirPods Leather Case" subheading="AirPods Pro | Horween Leather" />
+          <Card id="airpods-leather-case" picture={airpodBlack}     heading="AirPods Leather Case" subheading="AirPods Pro | Horween Leather | Black" />
+          <Card id="airpods-darling" picture={airpodDarling}   heading="AirPods Leather Case" subheading="AirPods Pro | Horween Leather | Darling" />
+          <Card id="airpods-Igiris" picture={airpodIgirisred} heading="AirPods Leather Case" subheading="AirPods Pro | Horween Leather | Igiris" />
+          <Card id="airpods-Ironzap" picture={airpodIronzap}   heading="AirPods Leather Case" subheading="AirPods Pro | Horween Leather | Ironzap" />
         </div>
       </div>
 

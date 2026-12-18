@@ -39,7 +39,7 @@ const Bestseller = () => {
           <Card id="modern-leather-case1" picture={iphone17red} heading="Modern Leather Case" subheading="iPhone 17 Series | Red" />
           <Card id="modern-leather-case2" picture={iphone17green} heading="Modern Leather Case" subheading="iPhone 17 Series | Green" />
           <Card id="modern-leather-case3" picture={iphone17special} heading="Modern Leather Case" subheading="iPhone 17 Series | Special" />
-          <Card id="modern-leather-case4" picture={picphone} heading="Modern Leather Case" subheading="iPhone 17 Series | Green" />
+          <Card id="modern-leather-case4" picture={picphone} heading="Modern Leather Case" subheading="iPhone 17 Series | classic Brown" />
         </div>
 
       </div>
@@ -90,10 +90,10 @@ const Bestseller = () => {
 
       <div className='w-full px-10 py-10 bg-gray-50'>
         <div className='grid grid-cols-1 md:grid-cols-4 gap-6 p-20'>
-          <Card id="chargingcable1" picture={cable1} heading="Universal Cable" subheading="100W USB-C | Cable" />
-          <Card id="chargingcable2" picture={cable2} heading="Universal Cable" subheading="100W USB-C | Cable" />
-          <Card id="chargingcable3" picture={cable3} heading="Universal Cable" subheading="100W USB-C | Cable" />
-          <Card id="chargingcable4" picture={cable4} heading="Universal Cable" subheading="100W USB-C | Cable" />
+          <Card id="chargingcable1" picture={cable1} heading="Universal Cable-GREY" subheading="100W USB-C | Cable" />
+          <Card id="chargingcable2" picture={cable2} heading="Universal Cable-BLACK" subheading="100W USB-C | Cable" />
+          <Card id="chargingcable3" picture={cable3} heading="Universal Cable-ARMY BEIGE" subheading="100W USB-C | Cable" />
+          <Card id="chargingcable4" picture={cable4} heading="Universal Cable-PURPLE" subheading="100W USB-C | Cable" />
         </div>
       </div>
     </>

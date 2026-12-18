@@ -112,25 +112,25 @@ const Charging = () => {
               id="magpower1"
               picture={magpower1}
               heading="Magnetic Power Bank"
-              subheading="MagSafe | Multi-Device"
+              subheading="MagSafe | Multi-Device | Dark Grey"
             />
             <Card
               id="magpower2"
               picture={magpower2}
               heading="Wireless Pad"
-              subheading="Magnetic Power Bank"
+              subheading="Magnetic Power Bank| Green"
             />
             <Card
               id="magpower3"
               picture={magpower3}
               heading="Magnetic Power Bank"
-              subheading="65W | Dual Port GaN"
+              subheading="65W | Dual Port GaN| Orange"
             />
             <Card
               id="magpower4"
               picture={magpower4}
               heading="Magnetic Power Bank"
-              subheading="100W | USB-C PD"
+              subheading="100W | USB-C PD | Custom Grizzed"
             />
           </div>
         </div>

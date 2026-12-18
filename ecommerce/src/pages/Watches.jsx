@@ -57,10 +57,10 @@ const Case = () => {
       <h1 className='text-center text-6xl font-bold'>Our Exciting Watch Bands</h1>
       <div className='w-full px-10 py-10 '>
         <div className='grid grid-cols-1 md:grid-cols-4 gap-6 pl-10 pr-10'>
-          <Card id="specialwatchsec1" picture={specialwatch1} heading="Modern Leather watch" subheading="| Horween" />
-          <Card id="specialwatchsec2" picture={specialwatch2} heading="Modern Leather Case" subheading="| Horween" />
-          <Card id="specialwatchsec3" picture={specialwatch3} heading="Modern Leather Case" subheading="| Horween" />
-          <Card id="specialwatchsec4" picture={specialwatch4} heading="Modern Leather Case" subheading="| Horween" />
+          <Card id="specialwatchsec1" picture={specialwatch1} heading="Modern Leather watch" subheading="| Horween | Silver" />
+          <Card id="specialwatchsec2" picture={specialwatch2} heading="Modern Leather Case" subheading="| Horween | Blue" />
+          <Card id="specialwatchsec3" picture={specialwatch3} heading="Modern Leather Case" subheading="| Horween | Green" />
+          <Card id="specialwatchsec4" picture={specialwatch4} heading="Modern Leather Case" subheading="| Horween | OG" />
         </div>
       </div>
       <div className='w-full flex justify-center items-center gap-20'>
@@ -76,10 +76,10 @@ const Case = () => {
 
       <div className='w-full px-10 py-10 '>
         <div className='grid grid-cols-1 md:grid-cols-4 gap-6 pl-10 pr-10'>
-          <Card id="sport-band-grey" picture={watchpagepic1} heading="Sport Band" subheading="Waterproof | FKM Rubber" />
-          <Card id="sport-band-fadeblue" picture={watchpagepic2} heading="Sport Band" subheading="Waterproof | FKM Rubber" />
-          <Card id="sport-band-orange" picture={watchpagepic3} heading="Sport Band" subheading="Waterproof | FKM Rubber" />
-          <Card id="sport-band-white" picture={watchpagepic4} heading="Sport Band" subheading="Waterproof | FKM Rubber" />
+          <Card id="sport-band-grey" picture={watchpagepic1} heading="Sport Band" subheading="Waterproof | FKM Rubber | Light Grey" />
+          <Card id="sport-band-fadeblue" picture={watchpagepic2} heading="Sport Band" subheading="Waterproof | FKM Rubber | Light Blue" />
+          <Card id="sport-band-orange" picture={watchpagepic3} heading="Sport Band" subheading="Waterproof | FKM Rubber | Orange" />
+          <Card id="sport-band-white" picture={watchpagepic4} heading="Sport Band" subheading="Waterproof | FKM Rubber | Silver" />
         </div>
       </div>
 
@@ -89,10 +89,10 @@ const Case = () => {
 
       <div className='w-full px-10 py-10 '>
         <div className='grid grid-cols-1 md:grid-cols-4 gap-6 pl-10 pr-10'>
-          <Card id="rugged-band-pro1" picture={ruggedwatchpic1} heading="Rugged Band" subheading="Extreme Durability | FKM Rubber" />
-          <Card id="rugged-band-pro2" picture={ruggedwatchpic2} heading="Rugged Band" subheading="Extreme Durability | FKM Rubber" />
-          <Card id="rugged-band-pro3" picture={ruggedwatchpic3} heading="Rugged Band" subheading="Extreme Durability | FKM Rubber" />
-          <Card id="rugged-band-pro4" picture={ruggedwatchpic4} heading="Rugged Band" subheading="Extreme Durability | FKM Rubber" />
+          <Card id="rugged-band-pro1" picture={ruggedwatchpic1} heading="Rugged Band" subheading="Extreme Durability | FKM Rubber | Black" />
+          <Card id="rugged-band-pro2" picture={ruggedwatchpic2} heading="Rugged Band" subheading="Extreme Durability | FKM Rubber | Orange" />
+          <Card id="rugged-band-pro3" picture={ruggedwatchpic3} heading="Rugged Band" subheading="Extreme Durability | FKM Rubber | Yellow" />
+          <Card id="rugged-band-pro4" picture={ruggedwatchpic4} heading="Rugged Band" subheading="Extreme Durability | FKM Rubber | Beige" />
         </div>
       </div>
 
@@ -103,9 +103,9 @@ const Case = () => {
 
       <div className='w-full px-10 py-10 '>
         <div className='grid grid-cols-1 md:grid-cols-4 gap-6 pl-10 pr-10'>
-          <Card id="metal-band-pro1" picture={metalwatch1} heading="Metal Band" subheading="Titanium | Polished Finish" />
-          <Card id="metal-band-pro2" picture={metalwatchpic2} heading="Metal Band" subheading="Titanium | Polished Finish" />
-          <Card id="metal-band-pro3" picture={metalwatchpic3} heading="Metal Band" subheading="Titanium | Polished Finish" />
+          <Card id="metal-band-pro1" picture={metalwatch1} heading="Metal Band" subheading="Titanium | Polished Finish | Classic Black" />
+          <Card id="metal-band-pro2" picture={metalwatchpic2} heading="Metal Band" subheading="Titanium | Polished Finish | Classic Silver" />
+          <Card id="metal-band-pro3" picture={metalwatchpic3} heading="Metal Band" subheading="Titanium | Polished Finish | Classic Silver" />
         </div>
       </div>
 
